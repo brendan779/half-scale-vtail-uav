@@ -8,7 +8,12 @@ A fixed-wing V-tail pusher UAV with a span of about 2.1 m. It is modelled in Sol
 >
 > This page explains what the files are and how the aircraft goes together in general. **A full step-by-step build manual will come later.**
 
-**On this page:** [Specifications](#specifications) · [What's in the repository](#whats-in-the-repository) · [Moulds](#moulds) · [Printed aircraft parts](#printed-aircraft-parts) · [Mould inserts and tools](#mould-inserts-and-tools) · [Launcher parts](#launcher-parts) · [How it goes together](#how-it-goes-together) · [CFD results](#cfd-results) · [Known gaps](#known-gaps)
+**On this page:** [Where the 3MF files are](#where-the-3mf-files-are) · [Specifications](#specifications) · [What's in the repository](#whats-in-the-repository) · [Moulds](#moulds) · [Printed aircraft parts](#printed-aircraft-parts) · [Mould inserts and tools](#mould-inserts-and-tools) · [Launcher parts](#launcher-parts) · [How it goes together](#how-it-goes-together) · [CFD results](#cfd-results) · [Known gaps](#known-gaps)
+
+## Where the 3MF files are
+
+- **Moulds:** too big for this repository, so download them here: [wing moulds](https://github.com/brendan779/half-scale-vtail-uav/releases/download/v0.2/moulds-1-wings-P1S-PETG-CF.3mf) (75 MB) and [fuselage, tail and V-tail moulds](https://github.com/brendan779/half-scale-vtail-uav/releases/download/v0.2/moulds-2-fuselage-tail-vtail-P1S-PETG-CF.3mf) (98 MB).
+- **Printed parts:** in each part's own folder under [`print-files/`](print-files), next to its `stl` folder. The tables below link to every folder.
 
 ## Specifications
 
@@ -91,7 +96,7 @@ PETG unless noted. Left and right parts are not interchangeable unless noted.
 | [`24-aileron-hinges-and-horns`](print-files/24-aileron-hinges-and-horns) | Three hinge plates per aileron, and the sockets that hold the control horns |
 | [`30-servo-covers`](print-files/30-servo-covers) | Aileron servo covers with posts the servos screw to. The V-tail servo hatch covers are here too |
 | [`28-wing-tips`](print-files/28-wing-tips) | Lightweight wing tips, printed with low infill |
-| [`31-ailerons`](print-files/31-ailerons) | Aileron shapes, STL only. See [Known gaps](#known-gaps) |
+| [`31-ailerons`](print-files/31-ailerons) | The ailerons, each printed in two halves and joined with two 3 mm carbon rods. Whole shapes are included as STLs, for casting or a bigger printer |
 
 ### V-tail
 
@@ -150,6 +155,7 @@ This is an overview, not a procedure.
 | Wing | 10 mm and 12 mm spars through the fuselage, plus 8 mm and 4 mm rods |
 | V-tail | 8 mm, 6 mm and 4 mm |
 | Hinges | 4 mm |
+| Aileron joints | two 3 x 40 mm in each |
 | Fuselage ribs | three 3 mm |
 | Tail joint | three 6x4 mm tubes with 4 mm rods |
 
@@ -214,7 +220,6 @@ The flight controller, ESC and receiver are simplified stand-ins drawn for this 
 
 ## Known gaps
 
-- **Ailerons:** the wing moulds don't form them, and at 339 mm they are too long for the P1S bed in one piece. They could be printed in two halves or cast; that isn't decided.
 - **Fit is unproven.** Clearances, latches, hinges and dowel holes come from the model, not from test prints.
 - **Balance point:** 353 mm from the nose is an assumption. The real weight and balance are not known yet.
 - **Antennas:** the antenna mounts assume 2.4 GHz stick antennas on SMA connectors.

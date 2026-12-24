@@ -76,7 +76,8 @@ Parts are already turned the right way up. Nothing has been test printed yet (24
 | 29-ruddervators | ruddervators-P1S-PETG.3mf | Left and right ruddervators, standing on end (3 walls, 15% infill) | 4 h 31 min | 51 g |
 | 30-servo-covers | aileron-servo-covers-P1S-PETG.3mf | Aileron servo covers, left and right, with servo posts (4 walls) | 1 h 53 min | 54 g |
 | 30-servo-covers | vtail-servo-hatches-P1S-PETG.3mf | V-tail servo hatch covers, left and right | 57 min | 5 g |
-| 31-ailerons | none, STL only | Left and right aileron shapes | - | - |
+| 31-ailerons | aileron-L-P1S-PETG.3mf | Left aileron in two halves (2 walls, 10% infill) | 3 h 58 min | 72 g |
+| 31-ailerons | aileron-R-P1S-PETG.3mf | Right aileron in two halves (2 walls, 10% infill) | 3 h 58 min | 72 g |
 
 - The frames and brackets are handed: keep left and right apart. The horn receptacles are the same.
 - 1-servo-hatch-left/separate-plates holds the first left-hand plates, for printing the frame and brackets or the receptacle alone.
@@ -116,9 +117,10 @@ Parts are already turned the right way up. Nothing has been test printed yet (24
 - Fuselage mould bolts: 12 M10 x 200 mm bolts with nuts and 24 washers (20 mm across) go right through both halves, 6 along the top and 6 along the belly. Six 6 x 20 mm dowels line the halves up, on top of the 16 used to join the pieces. The recesses fit a washer, not a socket, so use a 17 mm spanner. Snug is enough.
 - The right wing mould is a mirror of the left. It needs the mirrored aileron hinge plugs, aileron-hinge-plugs-R in folder 15.
 - V-tail bottom 2 leaves a few 1 mm crumbs beside the hinge rod groove. Sand them off.
-- Folders 22 to 31 and the battery block were added on 24 Dec 2026. All slice without warnings. Supports are on for the ribs with hinge blocks, fuselage rib 4, the wing tips, ruddervators, servo covers and battery block.
+- Folders 22 to 31 and the battery block were added on 24 Dec 2026. All slice without warnings. Supports are on for the ribs with hinge blocks, fuselage rib 4, the wing tips, ruddervators, servo covers, ailerons and battery block.
 - Ribs are handed: keep left and right apart. They assume a 0.5 mm skin, so check the cured skin first.
 - Motor mounts and hinge plates: treat the PETG ones as fit checks. For flight, cut the same shapes from G10, carbon plate or aluminium, since the motor's heat and load will creep PETG.
 - Ruddervators and V-tail hatch covers have a small foot on the bed. Keep the brim, and don't rush them.
 - V-tail hatch covers are 1 mm thick. They can also be laid up in carbon.
-- Ailerons are 339 mm long, so they don't fit the P1S bed in one piece, and the wing mould does not form them. How to make them is still open: cut them in two to print, or cast them.
+- Ailerons: each is cut in two, 162 mm from the outer end, because 339 mm is too long for the P1S bed. The halves stand on the cut face. Glue them with epoxy over two 3 x 40 mm carbon rods (3.2 mm holes, 20.6 mm deep), with the 4 mm hinge rod in place to keep them straight. Wax or grease the hinge rod so it does not get glued in. Clear all support from the hinge slots and the horn slot first.
+- A finished aileron weighs roughly 57 g. The whole aileron shapes are in the stl folder too, for casting or a bigger printer. The SolidCraft model still has each aileron in one piece.

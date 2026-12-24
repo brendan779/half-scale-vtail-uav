@@ -10,11 +10,16 @@ The SolidCraft model was laid out around supplier and community models of the pa
 - AT3520 motor and APC 14x8 propeller
 - KST X10 mini and ES08MDII servos, KST servo arm
 - TFmini Plus distance sensor, GPS module, pitot tube with ASPD-4525 board
+- iFlight BLITZ Wing H743 flight controller, Hobbywing Skywalker 80A ESC and RadioMaster XR4 receiver. The model has simplified stand-ins for these, drawn for this project from published sizes and drawings
 - M3 heat-set inserts and a press-fit standoff
 
 ## Launcher
 
 `launcher/Launcher.step` includes publicly available models of bought parts: an OpenBuilds gantry plate, V-wheels, aluminium profile, bearings and a shock absorber.
+
+## Airflow results
+
+Run with FoamPilot. The figures are this project's own.
 
 ## Flyby film
 

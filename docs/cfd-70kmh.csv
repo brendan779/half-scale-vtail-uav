@@ -1,0 +1,13 @@
+case,alpha_deg,CL,Cm
+vtail_4.5deg_nose_down,-6,-0.1263,0.0551
+vtail_4.5deg_nose_down,-4,0.0547,0.0283
+vtail_4.5deg_nose_down,-2,0.2383,0.01
+vtail_4.5deg_nose_down,0,0.4229,-0.0058
+vtail_4.5deg_nose_down,2,0.6026,-0.0206
+vtail_4.5deg_nose_down,4,0.7664,-0.0344
+vtail_0deg,-6,-0.0841,-0.0038
+vtail_0deg,-4,0.0978,-0.0409
+vtail_0deg,-2,0.2819,-0.0641
+vtail_0deg,0,0.468,-0.0839
+vtail_0deg,2,0.6456,-0.1012
+vtail_0deg,4,0.8061,-0.1162

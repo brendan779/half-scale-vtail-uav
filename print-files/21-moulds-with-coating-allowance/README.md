@@ -1,10 +1,14 @@
-# Moulds
+# Wing, V-tail and tail body moulds
 
-The `stl` folder holds all 34 mould pieces.
+One Bambu Studio project per section, with one piece per plate, set up for a Bambu P1S in PETG-CF. The `stl` folder has the same 28 pieces singly.
 
-The sliced Bambu Studio projects (3MF) are too big for this folder. Download them here:
+| Project | Plates |
+|---|---|
+| [wing-mould-L-P1S-PETG-CF.3mf](wing-mould-L-P1S-PETG-CF.3mf) | 8: left wing, top and bottom |
+| [wing-mould-R-P1S-PETG-CF.3mf](wing-mould-R-P1S-PETG-CF.3mf) | 8: right wing, top and bottom |
+| [vtail-moulds-L-and-R-P1S-PETG-CF.3mf](vtail-moulds-L-and-R-P1S-PETG-CF.3mf) | 8: both V-tail fins, top and bottom |
+| [tail-mould-P1S-PETG-CF.3mf](tail-mould-P1S-PETG-CF.3mf) | 4: tail body |
 
-- [moulds-1-wings-P1S-PETG-CF.3mf](https://github.com/brendan779/half-scale-vtail-uav/releases/download/v0.2/moulds-1-wings-P1S-PETG-CF.3mf): left and right wings, 16 plates, 75 MB
-- [moulds-2-fuselage-tail-vtail-P1S-PETG-CF.3mf](https://github.com/brendan779/half-scale-vtail-uav/releases/download/v0.2/moulds-2-fuselage-tail-vtail-P1S-PETG-CF.3mf): fuselage, tail body and V-tail, 18 plates, 98 MB
+The fuselage mould is in [34-fuselage-mould-stretched](../34-fuselage-mould-stretched).
 
 Don't auto-arrange the plates: some pieces only fit where they are. Settings, hardware and notes are in [PRINT-LIST.md](../PRINT-LIST.md).

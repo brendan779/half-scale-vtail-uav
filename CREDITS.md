@@ -23,7 +23,7 @@ The SolidCraft model was laid out around other people's models of the parts belo
 
 The GrabCAD and McMaster-Carr entries were matched afterwards by file name, title, part number or date. If one is wrong, or you made a model listed as "Source not found", please open an issue and it will be corrected.
 
-The iFlight BLITZ Wing H743 flight controller, Hobbywing Skywalker 80A ESC and RadioMaster XR4 receiver in the model are simplified stand-ins, drawn for this project from published sizes and drawings.
+The iFlight BLITZ Wing H743 flight controller, Hobbywing Skywalker 80A ESC, Hobbywing SkyWalker 2820SL motor, Auline S70 Ultra battery and RadioMaster XR4 receiver in the model are simplified stand-ins, drawn for this project from published sizes and drawings.
 
 ## Launcher
 

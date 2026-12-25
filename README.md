@@ -1,12 +1,14 @@
 # Half-scale V-tail UAV
 
-A fixed-wing V-tail pusher UAV with a span of about 2.1 m. It is modelled in SolidCraft and designed for moulded carbon fibre skins over 3D-printed ribs, frames and mounts.
+A fixed-wing V-tail pusher UAV with a span of about 2.1 m. It is modelled in SolidCraft and designed for moulded carbon fibre skins over carbon plate ribs and 3D-printed frames and mounts.
 
 ![Three-quarter view](renders/clean/01_three_quarter_front.png)
 
-> **Status: work in progress (24 December 2026).** The design is ready to start making moulds. Nothing has been flown, and the current set of parts and moulds has not been test printed. Expect changes once the first moulds and layups are done.
+> **Status: work in progress (25 December 2026).** The model is newer than the print files, see the note below. Nothing has been flown, and the current set of parts and moulds has not been test printed. Expect changes once the first moulds and layups are done.
 >
 > This page explains what the files are and how the aircraft goes together in general. **A full step-by-step build manual will come later.**
+
+> **The model and the print files don't match at the moment.** The SolidCraft model was updated on 25 December 2026 with a nose 150 mm longer, carbon plate ribs, a lighter motor and a new battery tray. The files in `print-files/` and on the Releases page were made for the version before it. Don't mix the two, above all for the fuselage mould, front hatch, nose parts, ribs, ESC shelf and motor mount. The matching earlier model is [here](https://github.com/brendan779/half-scale-vtail-uav/blob/aab9dc08b640790174f04a7309b43c7aed4afc64/model/raven-0.1.sc).
 
 **On this page:** [Where the 3MF files are](#where-the-3mf-files-are) · [Specifications](#specifications) · [What's in the repository](#whats-in-the-repository) · [Moulds](#moulds) · [Printed aircraft parts](#printed-aircraft-parts) · [Mould inserts and tools](#mould-inserts-and-tools) · [Launcher parts](#launcher-parts) · [How it goes together](#how-it-goes-together) · [CFD results](#cfd-results) · [Known gaps](#known-gaps)
 
@@ -21,13 +23,13 @@ A fixed-wing V-tail pusher UAV with a span of about 2.1 m. It is modelled in Sol
 |---|---|
 | Span | about 2.08 m |
 | Wing area used in the CFD | 0.391 m² |
-| Expected flying weight | 2.5 to 3 kg (estimate) |
+| Expected flying weight | about 3 kg without wiring (estimate) |
 | Skins | wet layup carbon, about 0.5 mm |
-| Motor and propeller | AT3520, 14x8, pusher |
+| Motor and propeller | Hobbywing SkyWalker 2820SL 550KV, APC 11x8, pusher |
 | ESC | Hobbywing Skywalker 80A |
 | Flight controller | iFlight BLITZ Wing H743 |
 | Receiver | RadioMaster XR4 |
-| Battery | 6S2P 21700 pack by default. A 6S3P fits by turning the battery block over |
+| Battery | Auline S70 Ultra 6S2P, 10000 mAh, 849 g |
 | Camera | DJI O4 Pro in the nose |
 | Other sensors | TFmini Plus distance sensor, GPS, airspeed |
 | Launch | bungee catapult, motor off until clear of the rail |
@@ -49,6 +51,8 @@ A fixed-wing V-tail pusher UAV with a span of about 2.1 m. It is modelled in Sol
 
 ## Moulds
 
+These belong to the earlier model with the shorter nose.
+
 Folder [`21-moulds-with-coating-allowance`](print-files/21-moulds-with-coating-allowance): 34 pieces, one per plate, about 199 hours and 11.3 kg of PETG-CF in total.
 
 | Set | Pieces | What it forms |
@@ -68,6 +72,8 @@ Folder [`21-moulds-with-coating-allowance`](print-files/21-moulds-with-coating-a
 - **Good first print:** `vtail-L-top-2` is one of the smaller pieces. Use it to try the dowel fit and the coating before printing the rest.
 
 ## Printed aircraft parts
+
+These belong to the earlier model. Several have since been replaced or redesigned.
 
 PETG unless noted. Left and right parts are not interchangeable unless noted.
 
@@ -163,6 +169,8 @@ This is an overview, not a procedure.
 
 ## CFD results
 
+These runs used the earlier shape, before the nose was made 150 mm longer.
+
 Two angle sweeps were run in FoamPilot on 24 December 2026, to find out why the design wanted to push its nose down at speed. They led to the V-tail being turned 4.5° nose-down. The wing root was already at 2.06° nose-up in both.
 
 ![Lift and pitching moment against angle](docs/images/cfd-lift-and-moment.png)
@@ -210,18 +218,24 @@ Stall was not simulated. A rough estimate is 34 to 37 km/h at 2.5 kg and 37 to 4
 
 ## About the SolidCraft file
 
-`model/raven-0.1.sc` is a copy of the working model with the imported supplier models taken out. The aircraft's own parts are unchanged: all 442 remaining bodies were compared with the working model and match. Some steps that picked a supplier model use a simple substitute:
+`model/raven-0.1.sc` is a copy of the working model of 25 December 2026, with the imported supplier models taken out. The aircraft's own parts are unchanged: all 528 remaining bodies were compared with the working model and match. Some steps that picked a supplier model use a simple substitute:
 
 - A plain stand-in block replaces the servo that cut the first aileron servo cover.
 - One sketch (Sketch20) sits on a fixed plane and keeps a flat traced outline of that servo.
-- The circle plane behind the pitot tube is a fixed offset plane.
 
-The flight controller, ESC and receiver are simplified stand-ins drawn for this project. Five early features (Wing L loft, Wing R mirror, SurfaceLoft3, Stitch4 and Remove11) show errors when the file opens. The working model has the same errors, and they don't affect the finished parts.
+The flight controller, ESC, receiver, motor and battery are simplified stand-ins drawn for this project. The label pictures on the battery are left out. Five early features (Wing L loft, Wing R mirror, SurfaceLoft3, Stitch4 and Remove11) show errors when the file opens. The working model has the same errors, and they don't affect the finished parts.
+
+**Main changes since the version of 24 December**
+
+- The nose is 150 mm longer ahead of the wing, to help balance the tail. The front hatch is longer to match.
+- The wing, V-tail, fuselage and tail ribs are carbon plate, 1 mm thick except for one 2 mm fuselage rib.
+- The motor is smaller and sits recessed in the tail.
+- The battery sits on a plate that clicks into a tray, so it can be moved to adjust the balance.
 
 ## Known gaps
 
 - **Fit is unproven.** Clearances, latches, hinges and dowel holes come from the model, not from test prints.
-- **Balance point:** 353 mm from the nose is an assumption. The real weight and balance are not known yet.
+- **Balance point:** the 353 mm used in the CFD is an assumption, measured from the earlier, shorter nose. The real weight and balance are not known yet.
 - **Antennas:** the antenna mounts assume 2.4 GHz stick antennas on SMA connectors.
 - **Renders** were made before the latest changes, so details such as the V-tail angle and belly differ from the model.
 - **Launcher:** `launcher/Launcher.step` is the original launcher and may contain leftover parts from an earlier project. The new cradle is in the SolidCraft model and folder 19.

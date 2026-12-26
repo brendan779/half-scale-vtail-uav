@@ -1,6 +1,6 @@
 # Print list
 
-This list matches the model of 25 December 2026. Nothing in it has been test printed as a complete set yet.
+This list matches the model of 26 December 2026. Replaced files are in [`deprecated`](../deprecated): don't print from there. Nothing in it has been test printed as a complete set yet.
 
 **Settings:** Bambu P1S, 0.4 mm nozzle, Bambu PETG Basic, 0.2 mm layers and a 4 mm brim unless a file name or note says otherwise. **Parts that fly: 1 wall, 8% infill.** Moulds, mould inserts, the launcher cradle, the test block, the practice dummy, the forming plug and the fit-check fairing use heavier settings, saved in their own files. Parts are already turned the right way up, and supports are switched on where they are needed.
 
@@ -21,34 +21,34 @@ This list matches the model of 25 December 2026. Nothing in it has been test pri
 | 19-launcher-parts | launch-key-P1S-PETG.3mf | Launch key for the belly | 34 min | 10 g |
 | 19-launcher-parts | launcher-cradle-P1S-PETG.3mf | Cradle for the launcher carriage (30% infill) | 10 h 56 min | 310 g |
 | 19-launcher-parts | keyway-test-block-P1S-PETG.3mf | Optional: just the keyway, for trying the key's fit (3 walls, 15% infill) | 36 min | 20 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 1: wing-L-bottom-1 | 6 h 8 min | 353 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 2: wing-L-bottom-2 | 6 h 15 min | 337 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 3: wing-L-bottom-3 | 5 h 23 min | 310 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 4: wing-L-bottom-4 | 5 h 35 min | 311 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 5: wing-L-top-1 | 6 h 19 min | 371 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 6: wing-L-top-2 | 5 h 46 min | 338 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 7: wing-L-top-3 | 5 h 46 min | 345 g |
-| 21-moulds-with-coating-allowance | wing-mould-L-P1S-PETG-CF.3mf | Plate 8: wing-L-top-4 | 6 h 8 min | 356 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 1: wing-R-bottom-1 | 6 h 8 min | 353 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 2: wing-R-bottom-2 | 6 h 16 min | 337 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 3: wing-R-bottom-3 | 5 h 26 min | 311 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 4: wing-R-bottom-4 | 5 h 32 min | 310 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 5: wing-R-top-1 | 6 h 22 min | 372 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 6: wing-R-top-2 | 5 h 49 min | 338 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 7: wing-R-top-3 | 5 h 51 min | 346 g |
-| 21-moulds-with-coating-allowance | wing-mould-R-P1S-PETG-CF.3mf | Plate 8: wing-R-top-4 | 6 h 3 min | 355 g |
-| 21-moulds-with-coating-allowance | tail-mould-P1S-PETG-CF.3mf | Plate 1: tail-side-L | 6 h 37 min | 356 g |
-| 21-moulds-with-coating-allowance | tail-mould-P1S-PETG-CF.3mf | Plate 2: tail-side-R | 6 h 37 min | 355 g |
-| 21-moulds-with-coating-allowance | tail-mould-P1S-PETG-CF.3mf | Plate 3: tail-top-front | 3 h 11 min | 146 g |
-| 21-moulds-with-coating-allowance | tail-mould-P1S-PETG-CF.3mf | Plate 4: tail-top-rear | 5 h 30 min | 253 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 1: vtail-L-bottom-1 | 3 h 39 min | 178 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 2: vtail-L-bottom-2 | 3 h 40 min | 185 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 3: vtail-L-top-1 | 3 h 37 min | 181 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 4: vtail-L-top-2 | 3 h 16 min | 179 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 5: vtail-R-bottom-1 | 3 h 45 min | 181 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 6: vtail-R-bottom-2 | 3 h 48 min | 189 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 7: vtail-R-top-1 | 3 h 41 min | 181 g |
-| 21-moulds-with-coating-allowance | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 8: vtail-R-top-2 | 3 h 20 min | 180 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 1: wing-L-bottom-1 | 6 h 8 min | 353 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 2: wing-L-bottom-2 | 6 h 15 min | 337 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 3: wing-L-bottom-3 | 5 h 23 min | 310 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 4: wing-L-bottom-4 | 5 h 35 min | 311 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 5: wing-L-top-1 | 6 h 19 min | 371 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 6: wing-L-top-2 | 5 h 46 min | 338 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 7: wing-L-top-3 | 5 h 46 min | 345 g |
+| MOULDS-CURRENT | wing-mould-L-P1S-PETG-CF.3mf | Plate 8: wing-L-top-4 | 6 h 8 min | 356 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 1: wing-R-bottom-1 | 6 h 8 min | 353 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 2: wing-R-bottom-2 | 6 h 16 min | 337 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 3: wing-R-bottom-3 | 5 h 26 min | 311 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 4: wing-R-bottom-4 | 5 h 32 min | 310 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 5: wing-R-top-1 | 6 h 22 min | 372 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 6: wing-R-top-2 | 5 h 49 min | 338 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 7: wing-R-top-3 | 5 h 51 min | 346 g |
+| MOULDS-CURRENT | wing-mould-R-P1S-PETG-CF.3mf | Plate 8: wing-R-top-4 | 6 h 3 min | 355 g |
+| MOULDS-CURRENT | tail-mould-P1S-PETG-CF.3mf | Plate 1: tail-side-L | 6 h 37 min | 356 g |
+| MOULDS-CURRENT | tail-mould-P1S-PETG-CF.3mf | Plate 2: tail-side-R | 6 h 37 min | 355 g |
+| MOULDS-CURRENT | tail-mould-P1S-PETG-CF.3mf | Plate 3: tail-top-front | 3 h 11 min | 146 g |
+| MOULDS-CURRENT | tail-mould-P1S-PETG-CF.3mf | Plate 4: tail-top-rear | 5 h 30 min | 253 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 1: vtail-L-bottom-1 | 3 h 39 min | 178 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 2: vtail-L-bottom-2 | 3 h 40 min | 185 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 3: vtail-L-top-1 | 3 h 37 min | 181 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 4: vtail-L-top-2 | 3 h 16 min | 179 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 5: vtail-R-bottom-1 | 3 h 45 min | 181 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 6: vtail-R-bottom-2 | 3 h 48 min | 189 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 7: vtail-R-top-1 | 3 h 41 min | 181 g |
+| MOULDS-CURRENT | vtail-moulds-L-and-R-P1S-PETG-CF.3mf | Plate 8: vtail-R-top-2 | 3 h 20 min | 180 g |
 | 24-aileron-hinges-and-horns | aileron-horn-receptacles-P1S-PETG.3mf | Left and right aileron horn receptacles | 15 min | under 1 g |
 | 25-aileron-lead-slot-rods | aileron-lead-slot-rods-P1S-PETG.3mf | Mould inserts for the aileron servo leads: 2 for the wing moulds (26 mm), 2 for the fuselage mould (27 mm) | 22 min | 8 g |
 | 28-wing-tips | wing-tips-P1S-PETG.3mf | Left and right wing tips | 1 h 56 min | 38 g |
@@ -66,14 +66,14 @@ This list matches the model of 25 December 2026. Nothing in it has been test pri
 | 33-battery-tray-and-plate | battery-plate-P1S-PETG.3mf | Click-in battery plate with squeeze tabs (supports, no brim) | 52 min | 19 g |
 | 33-battery-tray-and-plate | battery-release-fingers-P1S-PETG.3mf | Two upright release fingers for the battery plate | 11 min | 2 g |
 | 33-battery-tray-and-plate | battery-tray-P1S-PETG.3mf | Battery tray, glued into the ribs | 1 h 26 min | 31 g |
-| 34-fuselage-mould-stretched | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 1: fuselage-L-1, rear end | 8 h 26 min | 523 g |
-| 34-fuselage-mould-stretched | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 2: fuselage-L-2, middle, wing | 8 h 59 min | 542 g |
-| 34-fuselage-mould-stretched | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 3: fuselage-L-3, middle, front hatch | 8 h 52 min | 547 g |
-| 34-fuselage-mould-stretched | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 4: fuselage-L-4, nose | 6 h 27 min | 393 g |
-| 34-fuselage-mould-stretched | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 1: fuselage-R-1, rear end | 8 h 27 min | 519 g |
-| 34-fuselage-mould-stretched | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 2: fuselage-R-2, middle, wing | 9 h 0 min | 540 g |
-| 34-fuselage-mould-stretched | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 3: fuselage-R-3, middle, front hatch | 8 h 49 min | 545 g |
-| 34-fuselage-mould-stretched | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 4: fuselage-R-4, nose | 6 h 27 min | 388 g |
+| MOULDS-CURRENT | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 1: fuselage-L-1, rear end | 8 h 26 min | 523 g |
+| MOULDS-CURRENT | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 2: fuselage-L-2, middle, wing | 8 h 59 min | 542 g |
+| MOULDS-CURRENT | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 3: fuselage-L-3, middle, front hatch | 8 h 52 min | 547 g |
+| MOULDS-CURRENT | fuselage-mould-L-P1S-PETG-CF.3mf | Plate 4: fuselage-L-4, nose | 6 h 27 min | 393 g |
+| MOULDS-CURRENT | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 1: fuselage-R-1, rear end | 8 h 27 min | 519 g |
+| MOULDS-CURRENT | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 2: fuselage-R-2, middle, wing | 9 h 0 min | 540 g |
+| MOULDS-CURRENT | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 3: fuselage-R-3, middle, front hatch | 8 h 49 min | 545 g |
+| MOULDS-CURRENT | fuselage-mould-R-P1S-PETG-CF.3mf | Plate 4: fuselage-R-4, nose | 6 h 27 min | 388 g |
 | 35-front-hatch-stretched | front-hatch-cover-P1S-ASA-Aero.3mf | Front hatch cover, foamed ASA | 4 h 38 min | 25 g |
 | 35-front-hatch-stretched | front-hatch-hinge-and-small-parts-P1S-PETG.3mf | Hinge, lock slide, lock cover plate, hinge pin keeper | 25 min | 4 g |
 | 35-front-hatch-stretched | front-hatch-frame-P1S-PETG.3mf | Front hatch frame | 1 h 43 min | 21 g |
@@ -83,15 +83,23 @@ This list matches the model of 25 December 2026. Nothing in it has been test pri
 | 37-motor-mount-2820sl | motor-ring-2820sl-P1S-ASA.3mf | Glue-in ring for the recessed 2820SL motor (Bambu ASA) | 17 min | 2 g |
 | 37-motor-mount-2820sl | hinge-rod-end-blocks-x2-P1S-PETG.3mf | 2 end blocks for the ruddervator hinge rods, same both sides | 13 min | under 1 g |
 | 37-motor-mount-2820sl | cut/motor-plate-2820sl-2mm.dxf | Not a print: motor plate to cut from 2 mm carbon or G10, 1:1 in mm | - | about 2 g |
-| 38-carbon-ribs | rib-collars-and-blocks-P1S-PETG.3mf | 12 rod collars, 9 tail joint bosses, 2 spar blocks, 2 FC tray blocks and the airspeed board mount | 55 min | 12 g |
-| 38-carbon-ribs | cut/ (the seven 1mm DXF files) | Not prints: ribs 1, 2, 4, 5 and tail joint ribs A, B, C to cut from 1 mm carbon plate, 1:1 in mm | - | about 30 g |
-| 38-carbon-ribs | rib-3-blocks-P1S-PETG.3mf | For rib 3: launch block, 2 spar blocks, 2 FC tray blocks, 2 rod collars | 40 min | 15 g |
+| 38-carbon-ribs | rib-collars-and-blocks-P1S-PETG.3mf | 22 rod collars, 2 spar blocks, 2 FC tray blocks and the airspeed board mount | 52 min | 11 g |
+| 38-carbon-ribs | cut/ (the six 1mm DXF files) | Not prints: ribs 1, 2, 4, 5, the joint rib and rib C to cut from 1 mm carbon plate, 1:1 in mm | - | about 26 g |
+| 38-carbon-ribs | rib-3-blocks-P1S-PETG.3mf | For rib 3: launch block, 2 spar blocks, 2 FC tray blocks | 39 min | 15 g |
 | 38-carbon-ribs | cut/fuse-rib-3-2mm.dxf | Not a print: rib 3 to cut from 2 mm carbon plate, 1:1 in mm | - | about 13 g |
 | 39-carbon-wing-and-vtail-ribs | hinge-housings-P1S-PETG.3mf | 10 hinge housings: 3 per wing, 2 per V-tail half | 34 min | 11 g |
 | 39-carbon-wing-and-vtail-ribs | cut/ (eleven 1mm DXF files) | Not prints: 7 wing ribs and 4 V-tail ribs to cut from 1 mm carbon plate, 2 of each, 1:1 in mm | - | about 47 g |
 | 39-carbon-wing-and-vtail-ribs | cut/hinge-pin-2mm-cut-10.dxf | Not a print: hinge plate to cut from 2 mm carbon plate, 10 off | - | about 4 g |
-| 40-carbon-cutting-by-thickness | carbon-1mm-all-parts.dxf | Not a print: all 29 parts for 1 mm carbon plate nested in one drawing, 486 x 230 mm, all quantities included | - | about 77 g |
+| 40-carbon-cutting-by-thickness | carbon-1mm-all-parts.dxf | Not a print: all 34 parts for 1 mm carbon plate nested in one drawing, 489 x 331 mm, all quantities included (now with the carbon battery and FC trays) | - | about 103 g |
 | 40-carbon-cutting-by-thickness | carbon-2mm-all-parts.dxf | Not a print: all 12 parts for 2 mm carbon plate nested in one drawing, 137 x 93 mm, all quantities included | - | about 19 g |
+| 40-carbon-cutting-by-thickness/printed prototypes | carbon-prototypes-P1S-PET-CF-and-PETG-CF.3mf | PROTOTYPES for test fitting, not flight parts: all 46 carbon plate parts at their real 1 mm and 2 mm thickness. Plates 1-4 are the full set in PET-CF, plates 5-8 the same set in PETG-CF: print one set, not both. 1 wall, 8% infill, no supports or brim, 0.2 mm hole expansion | PET-CF 5.7 h, or PETG-CF 3.7 h | 94 g, or 92 g |
+| 41-aerial-fairings | aerial-fairings-P1S-ASA-Aero.3mf | Front and rear streamlined sleeves for the receiver aerials, foamed ASA, printed upside down, no supports. Check the bore against the real aerials first (10.4 mm low down, 9.4 mm above) | 1 h 10 min | 10 g |
+| 42-tail-fins | tail-fins-P1S-PLA-Aero.3mf | OPTIONAL. Left and right fin to glue under the V-tail for more yaw stability, foamed PLA. Print this or the ASA one, not both | 1 h 9 min | 10 g |
+| 42-tail-fins | tail-fins-P1S-ASA-Aero.3mf | OPTIONAL. The same two fins in foamed ASA, better in a hot car or strong sun | 52 min | 7 g |
+| 43-fuselage-alt-mould-top-bottom | fuselage-alt-mould-tubes-P1S-HT-PLA-GF.3mf | ALTERNATIVE to the fuselage and tail body plates in MOULDS-CURRENT, not an addition. Fuselage mould split top and bottom, nose to motor end, 10 plates, one piece each, with seats for four 16 mm carbon tubes. HT-PLA-GF, 3 walls, 12% infill, no supports | 50.5 h | 2,182 g |
+| 44-carbon-cloth-patterns | not a 3D print: PDF and DXF | Full-size cutting patterns for the carbon cloth: fuselage, wings, V-tails. See its README. Not test fitted | - | - |
+| 45-carbon-battery-and-fc-trays | carbon-tray-small-parts-P1S-PETG.3mf | For the carbon trays: 6 insert hooks, 2 insert latches, 2 tray shims, 4 FC standoffs, 2 FC rails, 2 FC latches | 56 min | 12 g |
+| 45-carbon-battery-and-fc-trays | cut/ (five 1mm DXF files) | Not prints: battery tray floor, tray rail (2 off), battery insert, FC tray, FC slide plate, from 1 mm carbon plate, 1:1 in mm. Already on the combined 1 mm sheet in folder 40 | - | about 31 g |
 
 ## Before you print
 
@@ -103,7 +111,10 @@ This list matches the model of 25 December 2026. Nothing in it has been test pri
 - **Foamed ASA parts** (ESC tray, TFmini mount, hatch covers) are sliced with the Bambu ASA-Aero profile. For another LW-ASA, set its own temperature and flow first.
 - These files are exports. If the model changes, they have to be exported again.
 
-## Moulds (folders 21 and 34)
+## Moulds (MOULDS-CURRENT)
+
+- **Fuselage:** print either the fuselage and tail body pieces here, or the [top and bottom mould in folder 43](43-fuselage-alt-mould-top-bottom), not both. Folder 43 has its own settings and hardware list.
+- The wing and V-tail moulds are needed either way.
 
 - One piece per plate, in PETG-CF: 0.2 mm layers, 3 walls (4 on the tail body mould), 12% adaptive cubic infill, 255 °C nozzle, 70 °C bed, 10 mm brim. The tail mould sides have no brim and only fit diagonally.
 - Supports are on only for wing bottom 2 and 4, V-tail bottom 1 and 2, and V-tail top 1.
@@ -117,9 +128,9 @@ This list matches the model of 25 December 2026. Nothing in it has been test pri
 - A fuselage piece 1 printed from the earlier release (v0.2) can be reused, since its shape matches to about 0.1 mm. The earlier pieces 2 and 3 do not fit.
 - **Hinge plugs (folder 15):** the right wing mould needs the mirrored set, `aileron-hinge-plugs-R`. The bottom aileron plug is the taller, wider one.
 
-## Carbon plate (folders 37 to 40)
+## Carbon plate (folders 37 to 40, and 45)
 
-- The DXF files are 1:1 in millimetres. Folder 40 has every part nested in one drawing per thickness, with all quantities included. The single files in folders 37, 38 and 39 are the same parts.
+- The DXF files are 1:1 in millimetres. Folder 40 has every part nested in one drawing per thickness, with all quantities included. The single files in folders 37, 38, 39 and 45 are the same parts.
 - The outlines have no allowance for the cutter's width.
 - Wing and V-tail ribs: cut 2 of each. The right side is the left one turned over.
 - **Don't drill the oval holes round.** They are oval because those spars cross the ribs at an angle.
@@ -129,14 +140,16 @@ This list matches the model of 25 December 2026. Nothing in it has been test pri
 
 ## Fuselage
 
-- **Dry fit first:** put ribs 1 to 3, the battery tray and the 3 mm rods together, then click the battery plate in and out at several positions before gluing. The ribs are far wider than the hatches, so they go in before the halves are joined.
+- **Trays:** folder 45 (carbon) is the standard. Folders 11 and 33 are the printed alternative. Both fit the same ribs, but don't mix parts of the two.
+- **Dry fit first:** put the ribs, the battery tray and the 3 mm rods together, then click the battery insert in and out at several positions before gluing. The ribs are far wider than the hatches, so they go in before the halves are joined.
 - **Rod collars:** the one with a flat side goes on the belly rod at rib 2, flat side up, under the battery tray.
 - **Rib 3:** the launch block, spar blocks and FC tray blocks only fit 2 mm plate. The launch block slots up onto the plate from below, with its short lip behind the plate. Glue it to the belly skin over its whole underside too, because that joint carries most of the launch pull.
-- **Rib 5:** two 3 mm rods, 128 mm long, tie it to rib 4. They end flush with the front of rib 4 and stick out 2 mm behind rib 5. It goes in through the open tail end, before the tail joint rib.
-- **Tail joint:** cut three 6 x 4 mm tubes to 20 mm and three 4 x 2 mm tubes to 90 mm. The 6 mm tubes start flush with the joint face and run forward. The 4 mm tubes slide 18 mm into them and reach 2 mm past rib C. The 3 bosses with the bigger hole go at rib A, the other 6 at ribs B and C.
-- **Battery plate:** use PETG, not PLA, because its tabs bend each time. Clear all the support from under the six hook feet. Push each release finger up through its slot from below until its foot sits in the pocket, then glue it.
+- **One-piece rib frame:** all seven ribs hang on five 3 mm solid rods: two high ones 755 mm, two low ones 308 mm and the belly one 382 mm. Four 1 m lengths are enough. Rod and rib positions are in the [build manual](../build-manual/01-fuselage.md). Don't use older ribs, because the rod holes have moved.
+- **Aerial fairings (folder 41):** check the bore against the real aerials first.
+- **Tail fins (folder 42):** optional. Mark L and R before taking them off the plate. Point both straight ahead, in line with the fuselage.
+- **Printed battery plate (folder 33):** use PETG, not PLA, because its tabs bend each time. Clear all the support from under the six hook feet. Push each release finger up through its slot from below until its foot sits in the pocket, then glue it.
 - **Taking the battery out:** squeeze both fingers inwards about 4 mm, slide the plate back and lift. Keep them squeezed while they pass the hatch frame.
-- **FC tray and plate:** use PETG. Clear the supports in the two rail channels fully, or the plate will bind. Check the FC's own screws, since the 2.3 mm holes assume M2.
+- **Printed FC tray and plate (folder 11):** use PETG. Clear the supports in the two rail channels fully, or the plate will bind. Check the FC's own screws, since the 2.3 mm holes assume M2.
 - **ESC tray:** its rear slot drops over the top edge of rib 5 and its front laps over rib 4. Put two hook-and-loop straps right round the ESC and tray, and use double-sided tape for the receiver.
 - **TFmini mount:** friction holds the sensor. Test the fit before gluing the mount in.
 - **SMA inserts:** the front one is 4.4 mm tall and the rear one 7 mm. The hex pocket is 8.3 mm across flats, for an assumed 8 mm connector: measure yours first.
